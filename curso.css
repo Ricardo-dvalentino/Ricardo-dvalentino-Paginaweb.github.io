@@ -1,0 +1,25 @@
+body{
+    background: linear-gradient(to right, #1e1e2f, #3a3a5a);
+    font-family: Arial;
+    color: white;
+    text-align: center;
+    padding: 40px;
+}
+
+h1{
+    color: #00d4ff;
+}
+
+a{
+    display: inline-block;
+    margin-top: 20px;
+    padding: 10px 20px;
+    background: #00d4ff;
+    color: black;
+    text-decoration: none;
+    border-radius: 10px;
+}
+
+a:hover{
+    background: white;
+}

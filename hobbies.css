@@ -1,0 +1,44 @@
+body{
+    background-color: #121212;
+    color: white;
+    font-family: Arial;
+    text-align: center;
+}
+
+h1{
+    margin-bottom: 30px;
+}
+
+ul{
+    list-style: none;
+    padding: 0;
+}
+
+li{
+    background-color: #1f1f1f;
+    margin: 15px auto;
+    padding: 15px;
+    width: 250px;
+    border-radius: 15px;
+    transition: transform 0.3s;
+}
+
+li:hover{
+    transform: scale(1.05);
+    background-color: #333;
+}
+
+img{
+    margin-top: 10px;
+    border-radius: 10px;
+}
+
+a{
+    display: inline-block;
+    margin-top: 20px;
+    padding: 10px 20px;
+    background: #1f1f1f;
+    color: white;
+    text-decoration: none;
+    border-radius: 10px;
+}
